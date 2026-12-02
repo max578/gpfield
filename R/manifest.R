@@ -103,7 +103,7 @@ orchestra_manifest <- S7::new_class(
     seed               = S7::new_property(S7::class_integer,
                                           default = NA_integer_),
     params             = S7::new_property(S7::class_data.frame,
-                                          default = data.frame()),
+                                          default = quote(data.frame())),
     outputs            = S7::new_property(S7::class_any, default = NULL),
     weights            = S7::new_property(S7::class_any, default = NULL),
     obs_target         = S7::new_property(S7::class_any, default = NULL),
