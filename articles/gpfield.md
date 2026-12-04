@@ -345,9 +345,9 @@ manifest
 #>   emitter:  gpfield 0.4.1.9000
 #>   target:   predictions
 #>   method:   gpfield:matern:point
-#>   run_id:   gpfield-d314bf7f1ea9
+#>   run_id:   gpfield-9128326624a9
 #>   outputs:  198 rows x 5 cols
-#>   hash:     sha256:d314bf7f1ea9e4b4bcffd851695063bb5d8e311867a5d4b54e709bca8d2abd06
+#>   hash:     sha256:9128326624a9c5e6d9d81b9926d24831ff977a9fe9c4763127d444105a1af85a
 verify_manifest(manifest)$ok
 #> [1] TRUE
 ```
@@ -471,13 +471,13 @@ depends on it. Package versions follow.
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.5 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -496,15 +496,15 @@ sessionInfo()
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] vctrs_0.7.3        cli_3.6.6          knitr_1.52         rlang_1.3.0       
-#>  [5] xfun_0.62          otel_0.2.0         textshaping_1.0.5  S7_0.2.2          
+#>  [5] xfun_0.63          otel_0.3.0         textshaping_1.1.0  S7_1.0.0          
 #>  [9] jsonlite_2.0.0     labeling_0.4.3     glue_1.8.1         htmltools_0.5.9   
-#> [13] ragg_1.5.2         sass_0.4.10        scales_1.4.0       rmarkdown_2.32    
-#> [17] grid_4.6.1         evaluate_1.0.5     jquerylib_0.1.4    fastmap_1.2.0     
-#> [21] yaml_2.3.12        lifecycle_1.0.5    compiler_4.6.1     RColorBrewer_1.1-3
-#> [25] fs_2.1.0           farver_2.1.2       systemfonts_1.3.2  digest_0.6.39     
+#> [13] ragg_1.5.2         sass_0.5.0         scales_1.4.0       rmarkdown_2.32    
+#> [17] grid_4.6.2         evaluate_1.0.5     jquerylib_0.1.4    fastmap_1.2.0     
+#> [21] yaml_2.3.12        lifecycle_1.0.5    compiler_4.6.2     RColorBrewer_1.1-3
+#> [25] fs_2.1.0           farver_2.1.2       systemfonts_1.3.4  digest_0.6.39     
 #> [29] viridisLite_0.4.3  R6_2.6.1           bslib_0.12.0       withr_3.0.3       
-#> [33] gtable_0.3.6       tools_4.6.1        agridat_1.26       pkgdown_2.2.1     
-#> [37] ggplot2_4.0.3      cachem_1.1.0       desc_1.4.3
+#> [33] gtable_0.3.6       tools_4.6.2        agridat_1.27       pkgdown_2.2.1     
+#> [37] ggplot2_4.0.4      cachem_1.1.0       desc_1.4.3
 ```
 
 ## References

@@ -50,7 +50,7 @@ as_orchestra_manifest(pred)
 #>   emitter:  gpfield 0.4.1.9000
 #>   target:   predictions
 #>   method:   gpfield:matern:point
-#>   run_id:   gpfield-88053910c51c
+#>   run_id:   gpfield-6bcc55679961
 #>   outputs:  64 rows x 6 cols
-#>   hash:     sha256:88053910c51c0d7d257a06efeac29b587ed6f63d6672af42275531619f2358b1
+#>   hash:     sha256:6bcc556799615153ed1eac2405edc399f5d569efd013ff0c41a47692870b27eb
 ```
