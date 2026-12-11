@@ -2,6 +2,8 @@
 
 ## gpfield (development version)
 
+- Attaching the package prints a message: this is a development release,
+  all exports are experimental, and it is not on CRAN.
 - The package has a logo.
 - README carries status badges and lists related packages.
 - CI runs lintr (report-only) and test coverage.
