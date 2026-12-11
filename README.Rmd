@@ -79,7 +79,7 @@ remotes::install_github("max578/gpfield")
 
 ## A minimal example
 
-```{r example}
+```{r example, message = FALSE}
 library(gpfield)
 
 # A noisy field on a 10 x 10 plot grid.
